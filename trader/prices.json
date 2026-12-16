@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-15T17:41:37Z",
+  "as_of": "2026-12-16T17:41:42Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
-    "MSFT": 423.005,
+    "MSFT": 424.34,
     "NVDA": 206.69,
     "AMZN": 250.69,
     "META": 621.03,
@@ -13,7 +13,7 @@
     "ORCL": 126.19,
     "ADBE": 246.14,
     "CRM": 222.2,
-    "NFLX": 58.16,
+    "NFLX": 59.615,
     "AMD": 483.9,
     "QCOM": 164.43,
     "TXN": 312.49,
@@ -25,13 +25,13 @@
     "MRK": 144.67,
     "UNH": 404.44,
     "V": 420.42,
-    "MA": 643.29,
+    "MA": 646.045,
     "COST": 1019.26,
     "WMT": 124.86,
     "HD": 333.66,
     "MCD": 263.04,
     "PG": 162.06,
-    "KO": 93.065,
+    "KO": 93.32,
     "PEP": 137.27,
     "NKE": 38.48,
     "AXP": 325.5,
@@ -40,8 +40,8 @@
   },
   "detail": {
     "MSFT": {
-      "prev_close": 428.19,
-      "time": "2026-12-15T17:41:36Z",
+      "prev_close": 422.28,
+      "time": "2026-12-16T17:41:41Z",
       "source": "yahoo"
     },
     "NVDA": {
@@ -90,8 +90,8 @@
       "source": "yahoo"
     },
     "NFLX": {
-      "prev_close": 59.41,
-      "time": "2026-12-15T17:41:38Z",
+      "prev_close": 58.57,
+      "time": "2026-12-16T17:41:45Z",
       "source": "yahoo"
     },
     "AMD": {
@@ -150,8 +150,8 @@
       "source": "yahoo"
     },
     "MA": {
-      "prev_close": 656.65,
-      "time": "2026-12-15T17:41:30Z",
+      "prev_close": 639.88,
+      "time": "2026-12-16T17:41:41Z",
       "source": "yahoo"
     },
     "COST": {
@@ -180,8 +180,8 @@
       "source": "yahoo"
     },
     "KO": {
-      "prev_close": 93.43,
-      "time": "2026-12-15T17:41:38Z",
+      "prev_close": 93.33,
+      "time": "2026-12-16T17:41:41Z",
       "source": "yahoo"
     },
     "PEP": {
